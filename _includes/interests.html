@@ -1,13 +1,12 @@
-<div class="interests-container container-block">
-<h2 class="container-block-title">Interests</h2>
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<div class="interests-container container-block lang-{{ l }}">
+<h2 class="container-block-title">{{ t.labels.interests }}</h2>
 <ul class="list-unstyled interests-list">
-  <li>Baseball - SoftBank Hawks</li>
-  <li>Gadgets</li>
-  <li>Coffee</li>
-  <li>Photography</li>
-  <li>Child-Rearing</li>
+{% for interest in t.interests %}
+  <li>{{ interest }}</li>
+{% endfor %}
 </ul>
 </div><!--//interests-->
-
-
-
+{% endfor %}

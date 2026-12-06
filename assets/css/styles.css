@@ -9,7 +9,7 @@
 /* styles.css */
 /* ======= Base ======= */
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: 'Roboto', 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
   color: #545E6C;
   background: #f5f5f5;
   font-size: 14px;
@@ -203,6 +203,7 @@ p {
   font-size: 18px;
   margin-top: 0;
   margin-bottom: 0;
+  padding-right: 140px;
   font-weight: 500;
 }
 .main-wrapper .time {
@@ -270,6 +271,9 @@ p {
     display: block;
     margin-top: 5px;
   }
+  .main-wrapper .job-title {
+    padding-right: 0;
+  }
   .main-wrapper .upper-row {
     margin-bottom: 0;
   }
@@ -280,12 +284,13 @@ p {
   .skillset .level-title {
     display: inline-block;
     float: left;
-    width: 30%;
+    width: 34%;
+    padding-right: 12px;
     margin-bottom: 0;
   }
   .skillset .level-bar {
     display: inline-block;
-    width: 70%;
+    width: 66%;
     float: left;
     position: relative;
     top: 1px;
@@ -303,4 +308,69 @@ used for profile image
   border: 0px solid #fff;
   border-radius: 100%;
   box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+html[data-lang="en"] .lang-ja {
+  display: none !important;
+}
+html[data-lang="ja"] .lang-en {
+  display: none !important;
+}
+.sidebar-wrapper .lang-switcher {
+  font-size: 12px;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.sidebar-wrapper .lang-switcher a {
+  color: rgba(255, 255, 255, 0.85);
+}
+.sidebar-wrapper .lang-switcher .active {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: default;
+}
+.talks-section .talks-group {
+  margin-bottom: 24px;
+}
+.talks-section .talks-group:last-child {
+  margin-bottom: 0;
+}
+.talks-section .talks-subsection-title {
+  color: #3F4650;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+.talks-section .talks-list {
+  margin-bottom: 0;
+}
+.talks-section .talk-item {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.talks-section .talk-item:last-child {
+  margin-bottom: 0;
+}
+.talks-section .talk-date {
+  color: #97AAC3;
+  font-size: 13px;
+  flex: 0 0 auto;
+  min-width: 56px;
+}
+.talks-section .talk-venue {
+  color: #545E6C;
+  font-size: 13px;
+}
+@media (max-width: 767px) {
+  .talks-section .talk-item {
+    display: block;
+  }
+  .talks-section .talk-date {
+    display: block;
+    margin-bottom: 2px;
+  }
 }

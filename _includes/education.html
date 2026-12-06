@@ -1,13 +1,14 @@
-<div class="education-container container-block">
-<h2 class="container-block-title">Education</h2>
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<div class="education-container container-block lang-{{ l }}">
+<h2 class="container-block-title">{{ t.labels.education }}</h2>
+{% for edu in t.education %}
 <div class="item">
-    <h4 class="degree">MEng in Computational Intelligence and Systems Science</h4>
-    <h5 class="meta">Tokyo Institute of Technology</h5>
-    <div class="time">2011 - 2013</div>
+    <h4 class="degree">{{ edu.degree }}</h4>
+    <h5 class="meta">{{ edu.school }}</h5>
+    <div class="time">{{ edu.time }}</div>
 </div><!--//item-->
-<div class="item">
-    <h4 class="degree">BEng in Control and Computer Engineering</h4>
-    <h5 class="meta">National Institute of Technology, Kitakyushu College</h5>
-    <div class="time">2004 - 2011</div>
-</div><!--//item-->
+{% endfor %}
 </div>
+{% endfor %}

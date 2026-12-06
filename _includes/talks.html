@@ -1,0 +1,32 @@
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<section class="section talks-section lang-{{ l }}">
+                <h2 class="section-title"><i class="fa fa-bullhorn"></i>{{ t.labels.talks }}</h2>
+                {% for group in t.talks.groups %}
+                <div class="talks-group">
+                    <h3 class="talks-subsection-title">{{ group.heading }}</h3>
+                    <ul class="list-unstyled talks-list">
+                        {% for item in group.items %}
+                        <li class="talk-item">
+                            <span class="talk-date">{{ item.date }}</span>
+                            <span class="talk-content">
+                                {% if item.url %}
+                                <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>
+                                {% else %}
+                                {{ item.title }}
+                                {% endif %}
+                                {% if item.venue %}
+                                <span class="talk-venue">({{ item.venue }})</span>
+                                {% endif %}
+                                {% if item.extra_url and item.extra_label %}
+                                — <a href="{{ item.extra_url }}" target="_blank" rel="noopener noreferrer">{{ item.extra_label }}</a>
+                                {% endif %}
+                            </span>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div><!--//talks-group-->
+                {% endfor %}
+            </section><!--//section-->
+{% endfor %}

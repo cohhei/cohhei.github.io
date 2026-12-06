@@ -1,6 +1,10 @@
-<section class="section summary-section">
-<h2 class="section-title"><i class="fa fa-user"></i>Career Profile</h2>
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<section class="section summary-section lang-{{ l }}">
+<h2 class="section-title"><i class="fa fa-user"></i>{{ t.labels.career_profile }}</h2>
 <div class="summary">
-    <p>{{site.data.career-profile.summary}}</p>
+    <p>{{ t.career_profile.summary }}</p>
 </div><!--//summary-->
 </section><!--//section-->
+{% endfor %}

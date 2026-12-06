@@ -1,6 +1,9 @@
-<section class="section experiences-section">
-                <h2 class="section-title"><i class="fa fa-briefcase"></i>Experiences</h2>
-                {% for job in site.data.experience %}
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<section class="section experiences-section lang-{{ l }}">
+                <h2 class="section-title"><i class="fa fa-briefcase"></i>{{ t.labels.experiences }}</h2>
+                {% for job in t.experience %}
                 <div class="item">
                     <div class="meta">
                         <div class="upper-row">
@@ -11,18 +14,16 @@
                     </div><!--//meta-->
                     <div class="details">
                         {% for detail in job.details %}
-                        <p>
-                            <b>{{ detail.title }}</b> - {{ detail.description }}
-                            <ul>
-                                {% for item in detail.list %}
-                                <li>{{ item }}</li>
-                                {% endfor %}
-                            </ul>
-                        </p>
+                        <p><b>{{ detail.title }}</b> - {{ detail.description }}</p>
+                        <ul>
+                            {% for item in detail.list %}
+                            <li>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
                         {% endfor %}
-                        <small>Keywords: {{ job.keywords }}</small>
+                        <small>{{ t.labels.keywords }}: {{ job.keywords }}</small>
                     </div><!--//details-->
                 </div><!--//item-->
                 {% endfor %}
             </section><!--//section-->
-
+{% endfor %}

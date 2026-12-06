@@ -1,7 +1,12 @@
-<div class="languages-container container-block">
-<h2 class="container-block-title">Languages</h2>
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<div class="languages-container container-block lang-{{ l }}">
+<h2 class="container-block-title">{{ t.labels.languages }}</h2>
 <ul class="list-unstyled interests-list">
-<li>Japanese <span class="lang-desc">(Native)</span></li>
-<li>English <span class="lang-desc">(Working)</span></li>
+{% for item in t.languages %}
+<li>{{ item.name }} <span class="lang-desc">({{ item.level }})</span></li>
+{% endfor %}
 </ul>
 </div><!--//interests-->
+{% endfor %}
