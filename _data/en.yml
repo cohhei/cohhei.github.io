@@ -1,0 +1,142 @@
+meta:
+  title: "Kohei Kimura - Software Engineer"
+  description: "Resume and portfolio of Kohei Kimura (cohhei), Tech Lead and Backend Software Engineer."
+
+profile:
+  name: "Kohei Kimura"
+  tagline: "Software Engineer"
+
+labels:
+  career_profile: "Career Profile"
+  experiences: "Experience"
+  talks: "Talks & Articles"
+  skills: "Skills & Proficiency"
+  keywords: "Keywords"
+  education: "Education"
+  languages: "Languages"
+  interests: "Interests"
+
+career_profile:
+  summary: >-
+    Tech Lead and backend software engineer on the <a href="https://cacoo.com" target="_blank" rel="noopener noreferrer">Cacoo</a> team at <a href="https://nulab.com" target="_blank" rel="noopener noreferrer">Nulab</a> in Fukuoka, Japan. Since 2018, I have led architecture, development, and production operations for this online diagramming service (4M+ accounts, ~40M monthly requests) across ~70 repositories spanning Go microservices, a legacy Java application, Node.js rendering services, and Kubernetes infrastructure. I focus on turning ambiguous requirements into clear technical roadmaps and building scalable engineering systems—including AI-native workflows, AI-agent API architecture, CI/CD modernization, and billing systems.
+
+experience:
+  - title: "Tech Lead / Backend Software Engineer"
+    time: "Jan 2018 – Present"
+    company: "Nulab, Fukuoka"
+    details:
+      - title: "Technical Leadership, Architecture & Infrastructure"
+        description: "End-to-end technical ownership across ~70 repositories"
+        list:
+          - "Migrated 27 editor API endpoints incrementally from legacy Java to Go, and built/maintained Go and Node.js/TypeScript microservices including AWS diagram import, server-side SVG rendering, webhook delivery, and PDF/image conversion."
+          - "Migrated 77 repositories from Backlog Git and Jenkins to GitHub Actions in ~2 months, introducing AWS OIDC authentication, reusable workflows, ArgoCD PR preview environments, and centralized Renovate."
+          - "Led AI-agent API planning and design (37 use cases, OAuth 2.0 / OpenAPI), pricing tier overhaul and legacy plan migration, on-premises Docker Compose distribution, security remediation, and performance optimization."
+      - title: "AI-Native Engineering & Team Enablement"
+        description: "Scaling a small team through automation, quality gates, and technical leadership"
+        list:
+          - "Redesigned the team workflow around AI agents (Claude Code, Codex, cross-model review gates, agent skills, autonomous triage/PR jobs), increasing PR volume ~6x while reducing production incidents from 8 to 2 YoY (H1 FY2026)."
+          - "Drove cross-team technical alignment on incident prevention, architecture documentation, and developer productivity; also handled team management and evaluations for 7–8 engineers during 2023–2024."
+    keywords: "Go, Java, TypeScript, Node.js, gRPC, GraphQL, Kubernetes, ArgoCD, Docker, AWS, Terraform, GitHub Actions, OpenTelemetry, PostgreSQL, Redis, RabbitMQ, AI Agents"
+
+  - title: "R&D Software Engineer"
+    time: "Sep 2016 – Dec 2017"
+    company: "IDC Frontier, Fukuoka"
+    details:
+      - title: "Data Center Optimization"
+        description: "Machine learning for power demand and PUE"
+        list:
+          - "Built machine learning models to optimize data center PUE (Power Usage Effectiveness) from server and cooling telemetry, covering data analysis, visualization, algorithm selection, and modeling environment setup."
+      - title: "IoT Backend & Data Engineering"
+        description: "Industry–academia IoT activity recognition project"
+        list:
+          - "Designed and built the backend architecture, data pipelines, and BI dashboards for sensor data collection and activity recognition in caregiving environments."
+    keywords: "Machine Learning, Data Analysis, Docker, IoT, BI"
+
+  - title: "Software Engineer"
+    time: "Apr 2013 – Aug 2016"
+    company: "IHI SCube, Yokohama"
+    details:
+      - title: "3D CAD Customization & Usage Analytics"
+        description: "Shipbuilding CAD automation and system integration"
+        list:
+          - "Designed, developed, and maintained ~180 automation and production-integration features for shipbuilding 3D CAD (Siemens NX), taking sole ownership from April 2015."
+          - "Proposed and implemented usage logging and analytics to drive data-informed workflow improvements."
+    keywords: "C, C++, Siemens NX (3D CAD)"
+
+talks:
+  groups:
+    - heading: "Talks & Courses"
+      items:
+        - date: "2023.07"
+          title: "Instructor, Schoo \"In-Depth Go Programming\" (10-part course, in Japanese)"
+          url: "https://schoo.jp/course/7506"
+        - date: "2019.07"
+          title: "Why Go is a Language for Microservices (in Japanese)"
+          url: "https://speakerdeck.com/cohhei/naze-go-hamaikurosabisufalsetamefalseyan-yu-nafalseka-why-go-is-a-language-for-microservices"
+        - date: "2019.06"
+          title: "Cloud-Native Approaches to Scalable Development, Infrastructure, and Organization"
+          venue: "AWS Summit Osaka 2019 (Co-speaker, in Japanese)"
+          extra_label: "Event Report"
+          extra_url: "https://dev.classmethod.jp/articles/aws-summit-osaka-2019-nulab-microservice/"
+        - date: "2018.11"
+          title: "Cacoo with Microservices"
+          url: "https://speakerdeck.com/cohhei/cacoo-with-microservices"
+          venue: "Alternative Architecture DOJO Offline #1"
+        - date: "2018.11"
+          title: "Migrating Cacoo to Microservices (in Japanese)"
+          url: "https://cacoo.com/diagrams/q9GdBVzyTf4r2PrK/0603F"
+          venue: "Kubernetes Meetup Tokyo #14"
+    - heading: "Tech Blog (Nulab Blog, in Japanese)"
+      items:
+        - date: "2024.07"
+          title: "Improving PR-Triggered Preview Environments Using Kubernetes Jobs"
+          url: "https://nulab.com/ja/blog/cacoo/improved-auto-deployment-for-pull-requests/"
+        - date: "2022.02"
+          title: "Automating Preview Environments per Pull Request for Faster Reviews"
+          url: "https://nulab.com/ja/blog/cacoo/auto-deployment-for-pull-requests/"
+        - date: "2018.12"
+          title: "Recap: Presenting Cacoo's Microservices at Kubernetes Meetup Tokyo #14 & Alternative Architecture DOJO #1"
+          url: "https://nulab.com/ja/blog/cacoo/presentations-about-cacoo-microservices/"
+        - date: "2018.09"
+          title: "Why Cacoo Chose Microservices on Kubernetes"
+          url: "https://nulab.com/ja/blog/cacoo/cacoo-microservices-with-kubernetes/"
+
+skills:
+  - title: "Go"
+    level: "95%"
+  - title: "Kubernetes & Docker"
+    level: "90%"
+  - title: "AWS"
+    level: "85%"
+  - title: "GitHub Actions / CI/CD"
+    level: "90%"
+  - title: "AI Agent Development"
+    level: "90%"
+  - title: "TypeScript / Node.js"
+    level: "80%"
+  - title: "Terraform"
+    level: "75%"
+  - title: "Java"
+    level: "70%"
+  - title: "C & C++"
+    level: "65%"
+
+education:
+  - degree: "MEng in Computational Intelligence and Systems Science"
+    school: "Tokyo Institute of Technology"
+    time: "2011 - 2013"
+  - degree: "BEng in Control and Computer Engineering"
+    school: "National Institute of Technology, Kitakyushu College"
+    time: "2004 - 2011"
+
+languages:
+  - name: "Japanese"
+    level: "Native"
+  - name: "English"
+    level: "Professional Working"
+
+interests:
+  - "Gadgets"
+  - "Coffee"
+  - "Photography"
+  - "Parenting"

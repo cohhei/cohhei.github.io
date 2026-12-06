@@ -1,14 +1,18 @@
-<section class="skills-section section">
-                <h2 class="section-title"><i class="fa fa-rocket"></i>Skills &amp; Proficiency</h2>
-                <div class="skillset">        
-                    {% for skill in site.data.skills %}
+{% assign langs = "en,ja" | split: "," %}
+{% for l in langs %}
+{% assign t = site.data[l] %}
+<section class="skills-section section lang-{{ l }}">
+                <h2 class="section-title"><i class="fa fa-rocket"></i>{{ t.labels.skills }}</h2>
+                <div class="skillset">
+                    {% for skill in t.skills %}
                     <div class="item">
                         <h3 class="level-title">{{ skill.title }}</h3>
                         <div class="level-bar">
                             <div class="level-bar-inner" data-level="{{ skill.level }}">
-                            </div>                                      
-                        </div><!--//level-bar-->                                 
+                            </div>
+                        </div><!--//level-bar-->
                     </div><!--//item-->
                     {% endfor %}
-                </div>  
+                </div>
             </section><!--//skills-section-->
+{% endfor %}

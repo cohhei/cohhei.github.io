@@ -1,0 +1,142 @@
+meta:
+  title: "木村 幸平 - ソフトウェアエンジニア"
+  description: "木村 幸平（cohhei）の職務経歴・スキル・登壇履歴（テックリード / バックエンドエンジニア）"
+
+profile:
+  name: "木村 幸平"
+  tagline: "ソフトウェアエンジニア"
+
+labels:
+  career_profile: "職務要約"
+  experiences: "職務経歴"
+  talks: "登壇・講座・技術ブログ"
+  skills: "スキルセット"
+  keywords: "技術・キーワード"
+  education: "学歴"
+  languages: "言語"
+  interests: "趣味・関心"
+
+career_profile:
+  summary: >-
+    株式会社ヌーラボ（福岡）にて、オンライン作図ツール <a href="https://cacoo.com" target="_blank" rel="noopener noreferrer">Cacoo</a>（アカウント数400万以上・月間約4,000万リクエスト）のテックリード・バックエンドエンジニアを担当。2018年より、Go のマイクロサービス群、Java レガシーアプリ、Node.js サービス、Kubernetes 基盤まで約70リポジトリの設計・開発・運用を牽引しています。曖昧な要件を技術ロードマップへ落とし込み、少人数でも自走できる仕組みづくりを得意とし、現在は AI ネイティブ開発プロセスの推進、AI エージェント向け API 設計、CI/CD 基盤刷新や料金プラン改定を主導しています。
+
+experience:
+  - title: "テックリード / バックエンドエンジニア"
+    time: "2018年1月 – 現在"
+    company: "株式会社ヌーラボ（福岡）"
+    details:
+      - title: "アーキテクチャ設計・基盤刷新・技術主導"
+        description: "約70リポジトリの設計・開発・運用を牽引"
+        list:
+          - "エディター向け API 27エンドポイントの Java から Go への段階的移行および、AWS 構成図インポート・サーバーサイド SVG 描画・Webhook 配信・PDF/画像変換などのマイクロサービス開発・保守を担当。"
+          - "Backlog Git と Jenkins に依存していた77リポジトリを約2か月で GitHub Actions へ全面移行（AWS OIDC 認証、再利用ワークフロー、ArgoCD プレビュー環境、Renovate 集中管理を導入）。"
+          - "AI エージェント向け API（ユースケース37件整理、OAuth 2.0 / OpenAPI 設計）、料金プラン改定・旧プラン廃止移行、オンプレミス版配布、セキュリティ脆弱性対応や性能改善を主導。"
+      - title: "AI ネイティブ開発推進・開発生産性向上"
+        description: "自動化・品質ゲート・仕組み化による少人数チームの推進"
+        list:
+          - "Claude Code や Codex を前提とした開発プロセスへ刷新し、クロスモデルレビューやエージェントスキル、無人 PR/トリアージジョブを整備。2026年度上期は前年同期比で PR 数約6倍・本番障害8件→2件を達成。"
+          - "設計判断のドキュメント化や他チームとの技術調整、障害再発防止の仕組みづくりを主導（2023–2024年は7〜8名規模のチーム運営・評価も兼務）。"
+    keywords: "Go, Java, TypeScript, Node.js, gRPC, GraphQL, Kubernetes, ArgoCD, Docker, AWS, Terraform, GitHub Actions, OpenTelemetry, PostgreSQL, Redis, RabbitMQ, AI エージェント"
+
+  - title: "R&D ソフトウェアエンジニア"
+    time: "2016年9月 – 2017年12月"
+    company: "株式会社IDCフロンティア（福岡）"
+    details:
+      - title: "データセンターコスト最適化"
+        description: "機械学習による電力・PUE 最適化"
+        list:
+          - "サーバー・冷却設備などのデータをもとに、データセンターの PUE（Power Usage Effectiveness）を最適化する機械学習モデルの構築と環境整備を担当。"
+      - title: "行動認識実証実験（IoT バックエンド）"
+        description: "産学連携 IoT プロジェクトの基盤構築"
+        list:
+          - "介護現場でのセンシングと行動認識に向けて、バックエンド設計・開発、データフロー構築、BI ツールによる可視化を担当。"
+    keywords: "機械学習, データ分析, Docker, IoT, BI"
+
+  - title: "ソフトウェアエンジニア"
+    time: "2013年4月 – 2016年8月"
+    company: "株式会社IHIエスキューブ（横浜）"
+    details:
+      - title: "3D CAD カスタマイズ開発・利用状況分析"
+        description: "造船メーカー向けシステム開発・運用"
+        list:
+          - "造船メーカー向け 3D CAD（Siemens NX）の自動化・生産システム連携機能（約180機能）の設計・開発・保守を担当（2015年4月からは単独で担当）。"
+          - "利用状況のログ収集・集計の仕組みを提案・導入し、データに基づく業務改善を推進。"
+    keywords: "C, C++, Siemens NX (3D CAD)"
+
+talks:
+  groups:
+    - heading: "登壇・講座"
+      items:
+        - date: "2023.07"
+          title: "Schoo「本気で学ぶ Go言語 全10回」講師"
+          url: "https://schoo.jp/course/7506"
+        - date: "2019.07"
+          title: "なぜ Go はマイクロサービスのための言語なのか"
+          url: "https://speakerdeck.com/cohhei/naze-go-hamaikurosabisufalsetamefalseyan-yu-nafalseka-why-go-is-a-language-for-microservices"
+        - date: "2019.06"
+          title: "クラウドネイティブがもたらすスケーラブルな開発、インフラストラクチャー、そして組織"
+          venue: "AWS Summit Osaka 2019（共同登壇）"
+          extra_label: "参加レポート"
+          extra_url: "https://dev.classmethod.jp/articles/aws-summit-osaka-2019-nulab-microservice/"
+        - date: "2018.11"
+          title: "Cacoo with Microservices"
+          url: "https://speakerdeck.com/cohhei/cacoo-with-microservices"
+          venue: "Alternative Architecture DOJO Offline #1"
+        - date: "2018.11"
+          title: "Cacoo のマイクロサービス化について"
+          url: "https://cacoo.com/diagrams/q9GdBVzyTf4r2PrK/0603F"
+          venue: "Kubernetes Meetup Tokyo #14"
+    - heading: "技術ブログ（ヌーラボブログ）"
+      items:
+        - date: "2024.07"
+          title: "Kubernetes の Job を使ってプルリクを起点に検証環境が自動で構築される仕組みを改善した話"
+          url: "https://nulab.com/ja/blog/cacoo/improved-auto-deployment-for-pull-requests/"
+        - date: "2022.02"
+          title: "プルリクを起点に検証環境が自動で構築されるようにしたら、すぐにレビューできるようになったのでみんなハッピーになれた話"
+          url: "https://nulab.com/ja/blog/cacoo/auto-deployment-for-pull-requests/"
+        - date: "2018.12"
+          title: "Cacoo の microservices 化について Kubernetes Meetup Tokyo #14 と Alternative Architecture DOJO #1 で発表してきました"
+          url: "https://nulab.com/ja/blog/cacoo/presentations-about-cacoo-microservices/"
+        - date: "2018.09"
+          title: "Cacoo はなぜ Kubernetes による microservices への道を選んだのか？"
+          url: "https://nulab.com/ja/blog/cacoo/cacoo-microservices-with-kubernetes/"
+
+skills:
+  - title: "Go"
+    level: "95%"
+  - title: "Kubernetes & Docker"
+    level: "90%"
+  - title: "AWS"
+    level: "85%"
+  - title: "GitHub Actions / CI/CD"
+    level: "90%"
+  - title: "AI エージェント開発"
+    level: "90%"
+  - title: "TypeScript / Node.js"
+    level: "80%"
+  - title: "Terraform"
+    level: "75%"
+  - title: "Java"
+    level: "70%"
+  - title: "C & C++"
+    level: "65%"
+
+education:
+  - degree: "知能システム科学専攻（修士）"
+    school: "東京工業大学"
+    time: "2011 - 2013"
+  - degree: "制御情報工学科・専攻科（学士）"
+    school: "北九州工業高等専門学校"
+    time: "2004 - 2011"
+
+languages:
+  - name: "日本語"
+    level: "ネイティブ"
+  - name: "英語"
+    level: "ビジネス・実務"
+
+interests:
+  - "ガジェット"
+  - "コーヒー"
+  - "写真"
+  - "子育て"

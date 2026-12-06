@@ -1,52 +1,59 @@
-<!-- Use icons from fontawesome when you are adding new item in the contact list  -->             
+<!-- Use icons from fontawesome when you are adding new item in the contact list  -->
+{% assign lang = page.lang | default: 'en' %}
 
-                 
      <div class="sidebar-wrapper">
             <div class="profile-container">
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <a href="{{ site.baseurl }}/" data-switch-lang="en" class="lang-switch-link{% if lang == 'en' %} active{% endif %}">English</a>
+                    /
+                    <a href="{{ site.baseurl }}/ja/" data-switch-lang="ja" class="lang-switch-link{% if lang == 'ja' %} active{% endif %}">日本語</a>
+                </div>
                 <img class="profile-img" src="{{site.baseurl}}/assets/images/{% if site.pic %}{{ site.pic }}{% else %}profile.png{% endif %}" alt="profile picture" />
-                <h1 class="name">{% if site.name %}{{site.name}}{% else %}Alan Doe{% endif %}</h1>
-                <h3 class="tagline">{% if site.tagline %}{{site.tagline}}{% else %}Full Stack Developer{% endif %}</h3>
+                <h1 class="name">
+                    <span class="lang-en">{{ site.data.en.profile.name }}</span>
+                    <span class="lang-ja">{{ site.data.ja.profile.name }}</span>
+                </h1>
+                <h3 class="tagline">
+                    <span class="lang-en">{{ site.data.en.profile.tagline }}</span>
+                    <span class="lang-ja">{{ site.data.ja.profile.tagline }}</span>
+                </h3>
             </div><!--//profile-container-->
-            
+
             <div class="contact-container container-block">
                 <ul class="list-unstyled contact-list">
 
                     {% if site.about %}
-                    <li class="website"><i class="fa fa-user"></i><a href="http://{{site.about}}" target="_blank">{{site.about}}</a></li>
+                    <li class="website"><i class="fa fa-user"></i><a href="http://{{site.about}}" target="_blank" rel="noopener noreferrer">{{site.about}}</a></li>
                     {% endif %}
-                    
+
                     {% if site.github %}
-                    <li class="github"><i class="fa fa-github"></i><a href="http://github.com/{{site.github}}" target="_blank">github.com/{{site.github}}</a></li>
-                    {% else %}
-                    <li class="github"><i class="fa fa-github"></i><a href="http://github.com/sharu725" target="_blank">github.com/sharu725</a></li>
+                    <li class="github"><i class="fa fa-github"></i><a href="https://github.com/{{site.github}}" target="_blank" rel="noopener noreferrer">github.com/{{site.github}}</a></li>
                     {% endif %}
-                    
+
                     {% if site.twitter %}
-                    <li class="twitter"><i class="fa fa-twitter"></i><a href="https://twitter.com/{{site.twitter}}" target="_blank">{{site.twitter}}</a></li>
-                    {% else %}
-                     <li class="twitter"><i class="fa fa-twitter"></i><a href="https://twitter.com/@webjeda" target="_blank">@webjeda</a></li>
+                    <li class="twitter"><i class="fa fa-twitter"></i><a href="https://twitter.com/{{ site.twitter | remove: '@' }}" target="_blank" rel="noopener noreferrer">{{site.twitter}}</a></li>
                     {% endif %}
-                    
+
                     {% if site.medium %}
-                    <li class="medium"><i class="fa fa-medium"></i><a href="https://medium.com/{{site.medium}}" target="_blank">{{site.medium}}</a></li>
+                    <li class="medium"><i class="fa fa-medium"></i><a href="https://medium.com/{{site.medium}}" target="_blank" rel="noopener noreferrer">{{site.medium}}</a></li>
                     {% endif %}
 
                     {% if site.blog %}
-                    <li class="website"><i class="fa fa-pencil"></i><a href="http://{{site.blog}}" target="_blank">{{site.blog}}</a></li>
+                    <li class="website"><i class="fa fa-pencil"></i><a href="http://{{site.blog}}" target="_blank" rel="noopener noreferrer">{{site.blog}}</a></li>
                     {% endif %}
 
                     {% if site.linkedin %}
-                    <li class="linkedin"><i class="fa fa-linkedin"></i><a href="https://in.linkedin.com/in/{{site.linkedin}}" target="_blank">{{site.linkedin}}</a></li>
+                    <li class="linkedin"><i class="fa fa-linkedin"></i><a href="https://www.linkedin.com/in/{{site.linkedin}}" target="_blank" rel="noopener noreferrer">{{site.linkedin}}</a></li>
                     {% endif %}
-                    
+
                     {% if site.blogjp %}
-                    <li class="website"><i class="fa fa-pencil"></i><a href="http://{{site.blogjp}}.hatenablog.com" target="_blank">{{site.blogjp}}.hatena (ja)</a></li>
+                    <li class="website"><i class="fa fa-pencil"></i><a href="https://{{site.blogjp}}.hatenablog.com" target="_blank" rel="noopener noreferrer">{{site.blogjp}}.hatena (ja)</a></li>
                     {% endif %}
                 </ul>
             </div><!--//contact-container-->
            {% include education.html %}
            {% include language.html %}
            {% include interests.html %}
-        
-            
+
+
         </div><!--//sidebar-wrapper-->
